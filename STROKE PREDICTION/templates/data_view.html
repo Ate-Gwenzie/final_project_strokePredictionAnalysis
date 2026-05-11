@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card shadow">
+    <div class="card-header bg-primary text-white">
+        <h3 class="mb-0">Cleaned Stroke Dataset</h3>
+    </div>
+    <div class="card-body">
+        <p class="text-muted">Showing all records from the CSV.</p>
+        <div class="table-responsive">
+            {{ data_table|safe }}
+        </div>
+    </div>
+</div>
+{% endblock %}
